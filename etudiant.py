@@ -13,5 +13,9 @@ class GestionEtudiants:
     def ajouter_etudiant(self, etudiant):
         self.etudiants.append(etudiant)
     
-        def supprimer_etudiant(self, matricule):
+    def supprimer_etudiant(self, matricule):
             self.etudiants = [e for e in self.etudiants if e.matricule != matricule]
+    
+    def afficher_etudiants(self):
+        for etudiant in self.etudiants:
+            print(etudiant)
