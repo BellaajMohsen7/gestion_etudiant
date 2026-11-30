@@ -15,3 +15,7 @@ class GestionNotes:
     def afficher_notes(self):
         for note in self.notes:
             print(note)
+    def calculer_moyenne(self):
+        if not self.notes:
+            return 0.0
+        return sum(note.valeur for note in self.notes) / len(self.notes)
