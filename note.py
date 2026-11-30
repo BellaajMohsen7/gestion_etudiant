@@ -12,3 +12,6 @@ class GestionNotes:
 
     def ajouter_note(self, note):
         self.notes.append(note)
+    def afficher_notes(self):
+        for note in self.notes:
+            print(note)
